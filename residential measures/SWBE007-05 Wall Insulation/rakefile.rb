@@ -682,7 +682,7 @@ if (not rake_task_name =~ /^(clean|none)$/)
             output_file, count = Modelkit::EnergyPlus.modify_objects(input_file, value_map)
             #puts("#{count} modifications made")
 
-            # Set SimulationControl fields 1, 2, and 3 to "No", "No", and "No"
+            # Set SimulationControl fields 1, 2, 3, and 6 to "No", "No", "No", and "No"
             sc_objs = output_file.find_objects_by_class_name("SimulationControl")
             if sc_objs.length != 1
               raise "More than one SimulationControl object found"
@@ -691,6 +691,7 @@ if (not rake_task_name =~ /^(clean|none)$/)
             sc.fields[1] = "No"
             sc.fields[2] = "No"
             sc.fields[3] = "No"
+            sc.fields[6] = "No"
             # Remove Sizing:Zone and Sizing:System objects
             sizing_zones = output_file.find_objects_by_class_name("Sizing:Zone")
             sizing_systems = output_file.find_objects_by_class_name("Sizing:System")
