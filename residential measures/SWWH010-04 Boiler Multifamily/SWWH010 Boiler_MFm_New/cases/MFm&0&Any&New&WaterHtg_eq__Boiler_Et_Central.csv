@@ -1,7 +1,7 @@
 skip,case_name,:combi,:central_dhw,:use_recirc,:recirc_peak_flow,:water_heater_type,:dhw_heating_source,:dhw_boiler_eff,:dhw_boiler_capacity,:dhw_boiler_design_flow,:dhw_demand_sch,:peak_flow
 ,RG-WaterHtg_eq-Boiler_Et_Central-0p78Et,FALSE,TRUE,FALSE,0.00002,gas,boiler,0.78,autosize,autosize,MFm_minute_dhw_demand_fraction.csv,0.000225
-#,RG-WaterHtg_eq-Boiler_Et_Central-0p96Et,FALSE,TRUE,FALSE,0.00002,gas,boiler,0.96,autosize,autosize,MFm_minute_dhw_demand_fraction.csv,0.000225
-#,RG-WaterHtg_eq-Boiler_Et_Central-0p98Et,FALSE,TRUE,FALSE,0.00002,gas,boiler,0.98,autosize,autosize,MFm_minute_dhw_demand_fraction.csv,0.000225
+,RG-WaterHtg_eq-Boiler_Et_Central-0p96Et,FALSE,TRUE,FALSE,0.00002,gas,boiler,0.96,autosize,autosize,MFm_minute_dhw_demand_fraction.csv,0.000225
+,RG-WaterHtg_eq-Boiler_Et_Central-0p98Et,FALSE,TRUE,FALSE,0.00002,gas,boiler,0.98,autosize,autosize,MFm_minute_dhw_demand_fraction.csv,0.000225
 ,RG-WaterHtg_eq-Boiler_Et_Central-0p78Et-Recirc,FALSE,TRUE,TRUE,0.00002,gas,boiler,0.78,autosize,autosize,MFm_minute_dhw_demand_fraction.csv,0.000225
-#,RG-WaterHtg_eq-Boiler_Et_Central-0p96Et-Recirc,FALSE,TRUE,TRUE,0.00002,gas,boiler,0.96,autosize,autosize,MFm_minute_dhw_demand_fraction.csv,0.000225
-#,RG-WaterHtg_eq-Boiler_Et_Central-0p98Et-Recirc,FALSE,TRUE,TRUE,0.00002,gas,boiler,0.98,autosize,autosize,MFm_minute_dhw_demand_fraction.csv,0.000225
+,RG-WaterHtg_eq-Boiler_Et_Central-0p96Et-Recirc,FALSE,TRUE,TRUE,0.00002,gas,boiler,0.96,autosize,autosize,MFm_minute_dhw_demand_fraction.csv,0.000225
+,RG-WaterHtg_eq-Boiler_Et_Central-0p98Et-Recirc,FALSE,TRUE,TRUE,0.00002,gas,boiler,0.98,autosize,autosize,MFm_minute_dhw_demand_fraction.csv,0.000225
