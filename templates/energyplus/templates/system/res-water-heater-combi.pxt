@@ -37,7 +37,7 @@ parameter "parasitic_fuel", :default=> "NaturalGas" #Electricity
 parameter "combi", :default => false #combined space heating and DHW
 
 # Solaris Technical - Behzad S. Rizi - 2026-09-03 - Develope Central multifamily DHW system.
-parameter "central_dhw", :default => false, :domain => Boolean
+parameter "central_dhw", :default => false, :domain => Boolean # false: existing per-dwelling-unit DHW; true: one building-level DHW plant serving all units.
 parameter "water_uses", :default => []
 # Master switch for the centralized distribution recirculation branch/pump topology.
 parameter "use_recirc", :default => false, :domain => Boolean
